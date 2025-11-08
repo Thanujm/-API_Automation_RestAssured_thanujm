@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-08T20:10:00 IST" name="API Suite" finished-at="2025-11-08T20:10:05 IST" duration-ms="4888">
+    <groups>
+    </groups>
+    <test started-at="2025-11-08T20:10:00 IST" name="User CRUD Tests" finished-at="2025-11-08T20:10:05 IST" duration-ms="4888">
+      <class name="com.example.api.tests.UserCRUDTest">
+        <test-method signature="createUser()[pri:1, instance:com.example.api.tests.UserCRUDTest@49912c99]" started-at="2025-11-08T20:10:00 IST" name="createUser" finished-at="2025-11-08T20:10:02 IST" duration-ms="2202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method signature="getUser()[pri:2, instance:com.example.api.tests.UserCRUDTest@49912c99]" started-at="2025-11-08T20:10:02 IST" name="getUser" finished-at="2025-11-08T20:10:03 IST" duration-ms="579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUser -->
+        <test-method signature="updateUser()[pri:3, instance:com.example.api.tests.UserCRUDTest@49912c99]" started-at="2025-11-08T20:10:03 IST" name="updateUser" finished-at="2025-11-08T20:10:04 IST" depends-on-methods="com.example.api.tests.UserCRUDTest.getUser" duration-ms="1228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+        <test-method signature="deleteUser()[pri:4, instance:com.example.api.tests.UserCRUDTest@49912c99]" started-at="2025-11-08T20:10:04 IST" name="deleteUser" finished-at="2025-11-08T20:10:05 IST" depends-on-methods="com.example.api.tests.UserCRUDTest.updateUser" duration-ms="813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+      </class> <!-- com.example.api.tests.UserCRUDTest -->
+    </test> <!-- User CRUD Tests -->
+  </suite> <!-- API Suite -->
+</testng-results>

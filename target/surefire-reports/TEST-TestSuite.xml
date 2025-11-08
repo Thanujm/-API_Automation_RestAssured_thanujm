@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="5.285" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/onsitego/Downloads/API_Automation_RestAssured/target/test-classes:/home/onsitego/Downloads/API_Automation_RestAssured/target/classes:/home/onsitego/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/home/onsitego/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/home/onsitego/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/home/onsitego/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/onsitego/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/onsitego/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/onsitego/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/onsitego/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/onsitego/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/onsitego/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/home/onsitego/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/home/onsitego/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/home/onsitego/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/home/onsitego/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/onsitego/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/onsitego/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/onsitego/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/onsitego/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/onsitego/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-testng/2.24.0/allure-testng-2.24.0.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/onsitego/Downloads/API_Automation_RestAssured/target/surefire/surefirebooter-20251108200959903_3.jar /home/onsitego/Downloads/API_Automation_RestAssured/target/surefire 2025-11-08T20-09-59_853-jvmRun1 surefire-20251108200959903_1tmp surefire_0-20251108200959903_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/onsitego/Downloads/API_Automation_RestAssured/target/test-classes:/home/onsitego/Downloads/API_Automation_RestAssured/target/classes:/home/onsitego/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/home/onsitego/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/home/onsitego/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/home/onsitego/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/onsitego/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/onsitego/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/onsitego/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/onsitego/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/onsitego/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/onsitego/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/home/onsitego/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/home/onsitego/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/home/onsitego/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/home/onsitego/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/onsitego/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/onsitego/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/onsitego/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/onsitego/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/onsitego/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-testng/2.24.0/allure-testng-2.24.0.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/home/onsitego/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/onsitego"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/onsitego/Downloads/API_Automation_RestAssured"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/onsitego/Downloads/API_Automation_RestAssured/target/surefire/surefirebooter-20251108200959903_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.16+8-Ubuntu-0ubuntu124.04.1"/>
+    <property name="user.name" value="onsitego"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.14.0-32-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/onsitego/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.16"/>
+    <property name="user.dir" value="/home/onsitego/Downloads/API_Automation_RestAssured"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.16+8-Ubuntu-0ubuntu124.04.1"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="createUser" classname="com.example.api.tests.UserCRUDTest" time="2.235">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://reqres.in/api/users
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		x-api-key=reqres-free-v1
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Thanuj",
+    "job": "SQA Engineer"
+}
+HTTP/1.1 201 Created
+Date: Sat, 08 Nov 2025 14:40:02 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 87
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Allow-Origin: http://localhost:5173
+Etag: W/"57-LUfYo3VPxHqc+82Jv02ZqPTY4+0"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Ratelimit-Limit: 100
+Ratelimit-Policy: 100;w=60
+Ratelimit-Remaining: 98
+Ratelimit-Reset: 60
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=68V7eIdqGhwMHzgKF409HFXOcFgbrATGV1xdqKjaw2M%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1762612801"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=68V7eIdqGhwMHzgKF409HFXOcFgbrATGV1xdqKjaw2M%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1762612801"
+Server: cloudflare
+Vary: Origin
+Via: 1.1 heroku-router
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+X-Reqres-Docs: https://reqres.in
+X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates: https://app.reqres.in/templates
+X-Reqres-Upgrade: https://app.reqres.in/upgrade
+X-Request-Id: 7f8bc4be-dabd-be98-e75d-6d7ed7d760a2
+X-Xss-Protection: 1; mode=block
+cf-cache-status: DYNAMIC
+CF-RAY: 99b5d2bb7812039f-HKG
+
+{
+    "name": "Thanuj",
+    "job": "SQA Engineer",
+    "id": "39",
+    "createdAt": "2025-11-08T14:40:01.982Z"
+}
+User created successfully with ID: 39
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="getUser" classname="com.example.api.tests.UserCRUDTest" time="0.582">
+    <system-out><![CDATA[Request method:	GET
+Request URI:	https://reqres.in/api/users/2
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		x-api-key=reqres-free-v1
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 08 Nov 2025 14:40:03 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Allow-Origin: http://localhost:5173
+Etag: W/"334-l4nkyILfvcYPQGUAclAvJEuZIac"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Ratelimit-Limit: 100
+Ratelimit-Policy: 100;w=60
+Ratelimit-Remaining: 98
+Ratelimit-Reset: 60
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=FuiNLwqm367oz1blj2NShQdkt9hmKB3gdfwBIypyUUs%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1762608231"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=FuiNLwqm367oz1blj2NShQdkt9hmKB3gdfwBIypyUUs%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1762608231"
+Server: cloudflare
+Vary: Origin, accept-encoding
+Via: 1.1 heroku-router
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+X-Reqres-Docs: https://reqres.in
+X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates: https://app.reqres.in/templates
+X-Reqres-Upgrade: https://app.reqres.in/upgrade
+X-Request-Id: 769d477d-4aa7-a1fb-8201-349ad162f86e
+X-Xss-Protection: 1; mode=block
+Age: 4571
+Cache-Control: max-age=14400
+cf-cache-status: HIT
+Content-Encoding: gzip
+CF-RAY: 99b5d2c389a3f325-HKG
+
+{
+    "data": {
+        "id": 2,
+        "email": "janet.weaver@reqres.in",
+        "first_name": "Janet",
+        "last_name": "Weaver",
+        "avatar": "https://reqres.in/img/faces/2-image.jpg"
+    },
+    "support": {
+        "url": "https://contentcaddy.io?utm_source=reqres&utm_medium=json&utm_campaign=referral",
+        "text": "Tired of writing endless social media content? Let Content Caddy generate it for you."
+    },
+    "_meta": {
+        "powered_by": "🚀 ReqRes - Deploy backends in 30 seconds",
+        "upgrade_url": "https://app.reqres.in/upgrade",
+        "docs_url": "https://reqres.in",
+        "template_gallery": "https://app.reqres.in/templates",
+        "message": "This API is powered by ReqRes. Deploy your own backend in 30 seconds!",
+        "features": [
+            "30 Second Backend Templates",
+            "Custom API Endpoints",
+            "Data Persistence",
+            "Real-time Analytics"
+        ],
+        "upgrade_cta": "Upgrade to Pro for unlimited requests, custom endpoints, and data persistence"
+    }
+}
+User details for ID 2 fetched successfully.
+]]></system-out>
+  </testcase>
+  <testcase name="updateUser" classname="com.example.api.tests.UserCRUDTest" time="1.228">
+    <system-out><![CDATA[Request method:	PUT
+Request URI:	https://reqres.in/api/users/39
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		x-api-key=reqres-free-v1
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "name": "Thanuj",
+    "job": "Senior QA Engineer"
+}
+HTTP/1.1 200 OK
+Date: Sat, 08 Nov 2025 14:40:04 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Allow-Origin: http://localhost:5173
+Etag: W/"53-1pGBP87Nb1h9NRC9RYSp0jo4rzo"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Ratelimit-Limit: 100
+Ratelimit-Policy: 100;w=60
+Ratelimit-Remaining: 98
+Ratelimit-Reset: 60
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=pDOrUwh3ktOr2OkqvPm0vrbZiDj1laiqYhlpbxmZCzU%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1762612804"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=pDOrUwh3ktOr2OkqvPm0vrbZiDj1laiqYhlpbxmZCzU%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1762612804"
+Server: cloudflare
+Vary: Origin, accept-encoding
+Via: 1.1 heroku-router
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+X-Reqres-Docs: https://reqres.in
+X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates: https://app.reqres.in/templates
+X-Reqres-Upgrade: https://app.reqres.in/upgrade
+X-Request-Id: 1a281399-e671-0de3-640a-1b66a2a8a86f
+X-Xss-Protection: 1; mode=block
+cf-cache-status: DYNAMIC
+Content-Encoding: gzip
+CF-RAY: 99b5d2c76ed00574-HKG
+
+{
+    "name": "Thanuj",
+    "job": "Senior QA Engineer",
+    "updatedAt": "2025-11-08T14:40:04.185Z"
+}
+User job updated successfully to Senior QA Engineer
+]]></system-out>
+  </testcase>
+  <testcase name="deleteUser" classname="com.example.api.tests.UserCRUDTest" time="0.814">
+    <system-out><![CDATA[Request method:	DELETE
+Request URI:	https://reqres.in/api/users/39
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		x-api-key=reqres-free-v1
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 204 No Content
+Date: Sat, 08 Nov 2025 14:40:05 GMT
+Connection: keep-alive
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, x-api-key
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Allow-Origin: http://localhost:5173
+Etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Ratelimit-Limit: 100
+Ratelimit-Policy: 100;w=60
+Ratelimit-Remaining: 96
+Ratelimit-Reset: 57
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=SdbwR6E5D8pV1DCETqrqOpNhZ8ZnxJYWLCk5qcQf0LE%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1762612805"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=SdbwR6E5D8pV1DCETqrqOpNhZ8ZnxJYWLCk5qcQf0LE%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1762612805"
+Server: cloudflare
+Vary: Origin
+Via: 1.1 heroku-router
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+X-Reqres-Docs: https://reqres.in
+X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates: https://app.reqres.in/templates
+X-Reqres-Upgrade: https://app.reqres.in/upgrade
+X-Request-Id: b773a08d-99aa-3759-9d28-c50bb15c9e70
+X-Xss-Protection: 1; mode=block
+cf-cache-status: DYNAMIC
+CF-RAY: 99b5d2ceae627eb1-HKG
+User deleted successfully.
+]]></system-out>
+  </testcase>
+</testsuite>
